@@ -1,0 +1,5 @@
+print("Name: Yogendra")
+print("Age: 21")
+print("Qualification: B.Tech")
+print("College Name: Simats Engineering")
+print("City: chennai")
